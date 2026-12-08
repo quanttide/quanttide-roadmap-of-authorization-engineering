@@ -8,3 +8,7 @@
 
 - 按范畴仓结构补齐本仓文档：README（定位/文档/约定/关联）、CONTRIBUTING、CHANGELOG、LICENSE
 - 新增 `orgs/index.md`：组织功能三阶段（组织与关系上账、法人上账与主账号收口、两端界面）与二期储备，三要素齐全，顺序依据回指意图仓、验收清单挂洞察仓判断
+
+### Changed
+
+- 根 `index.md` 阶段总纲：「尚未成文」改为组织三阶段标题级索引，指向 `orgs/index.md`
