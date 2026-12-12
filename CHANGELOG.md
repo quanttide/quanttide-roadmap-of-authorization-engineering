@@ -13,3 +13,7 @@
 
 - 根 `index.md` 阶段总纲：「尚未成文」改为租户三阶段标题级索引，指向 `tenants/index.md`
 - 术语改租户：组织 → 租户（Tenant）
+
+### Removed
+
+- `AGENTS.md` 必查清单删「与端级实现对齐」一条：应用仓 `src/<端>/docs/dev-guide/roadmap.md` 已废弃
